@@ -1,7 +1,7 @@
 public class Calcul {
     // Returns true if n is even, false otherwise
     public static boolean isEven(int n) {
-        sysout.println("Calculating if " + n + " is even (devA).");
+        System.out.println(" (devA)");
         return n % 2 == 0;
     }
 
